@@ -1,0 +1,1 @@
+Upload your actual menu photos from the Admin dashboard. Uploaded images are stored in this folder.
